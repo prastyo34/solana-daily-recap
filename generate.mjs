@@ -34,9 +34,11 @@ function loadEnv() {
 }
 const env = loadEnv();
 const API_KEY = process.env.COINGECKO_API_KEY || env.COINGECKO_API_KEY || "";
-const BASE = API_KEY
-  ? "https://pro-api.coingecko.com/api/v3"
-  : "https://api.coingecko.com/api/v3";
+// COINGECKO_BASE_URL lets a local auth proxy (which injects the key from
+// the Secure Vault) stand in for the Pro API without the key in a file.
+const BASE = process.env.COINGECKO_BASE_URL || env.COINGECKO_BASE_URL
+  || (API_KEY ? "https://pro-api.coingecko.com/api/v3" : "https://api.coingecko.com/api/v3");
+const PRO_MODE = Boolean(API_KEY) || Boolean(process.env.COINGECKO_BASE_URL || env.COINGECKO_BASE_URL);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -185,9 +187,9 @@ async function fetchData() {
   // when a Pro key is configured; otherwise the recap uses rule-based
   // context computed from fetched numbers.
   out.insights = null;
-  if (API_KEY) {
+  if (PRO_MODE) {
     console.log("Fetching CoinGecko AI Coin Insights (Pro key present)...");
-    const ins = await cgOptional("/insights?per_page=10");
+    const ins = await cgOptional("/insights?per_page=20");
     if (ins && Array.isArray(ins.data)) out.insights = ins.data;
     else if (ins && Array.isArray(ins)) out.insights = ins;
   } else {
@@ -202,7 +204,7 @@ function buildRecap(d, now) {
     generated_at_utc: now.toISOString(),
     date_label: new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Jakarta", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(now),
     source: "CoinGecko API",
-    api_mode: API_KEY ? "pro" : "public-demo",
+    api_mode: PRO_MODE ? "pro" : "public-demo",
     errors: d.errors,
     market: null, movers: { gainers: [], losers: [] }, volume: [], trendingPools: [], newPools: [], trendingSearch: [], why: [],
   };
@@ -289,11 +291,16 @@ function buildRecap(d, now) {
   }
 
   // "Why it moved": Coin Insights when available, else rule-based notes.
+  // /insights returns { title, description, related_coin_ids: [...] } —
+  // match each insight to the coins it mentions.
   const byId = {};
   if (Array.isArray(d.insights)) {
     for (const ins of d.insights) {
-      const cid = ins.coin_id || ins.coinId || (ins.coin && ins.coin.id);
-      if (cid) byId[cid] = ins.summary || ins.text || ins.content || "";
+      const text = [ins.title, ins.description].filter(Boolean).join(" — ")
+        || ins.summary || ins.text || ins.content || "";
+      const ids = Array.isArray(ins.related_coin_ids) ? ins.related_coin_ids
+        : ins.coin_id ? [ins.coin_id] : ins.coinId ? [ins.coinId] : [];
+      for (const cid of ids) if (cid && text && !byId[cid]) byId[cid] = text;
     }
   }
   for (const c of [...recap.movers.gainers.slice(0, 3), ...recap.movers.losers.slice(0, 2)]) {
@@ -411,7 +418,7 @@ ${r.why.map((w) => `<p><b>$${esc(w.symbol)} (${fmtPct(w.change_24h)})</b> — ${
 // ---------- main ----------
 async function main() {
   const now = new Date();
-  console.log(`Mode: ${API_KEY ? "Pro API (key set)" : "public Demo API (no key)"}`);
+  console.log(`Mode: ${PRO_MODE ? "Pro API" : "public Demo API (no key)"} via ${BASE}`);
   const d = await fetchData();
   const recap = buildRecap(d, now);
   const thread = buildThread(recap);
