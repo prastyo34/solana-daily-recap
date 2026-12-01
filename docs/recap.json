@@ -1,0 +1,410 @@
+{
+  "generated_at_utc": "2026-12-01T18:27:31.702Z",
+  "date_label": "Wednesday, 2 December 2026",
+  "source": "CoinGecko API",
+  "api_mode": "public-demo",
+  "errors": [],
+  "market": {
+    "sol_price": 72.97,
+    "sol_change_24h": 3.2097756559838273,
+    "sol_volume_24h": 2555228772.8592954,
+    "btc_price": 60400,
+    "btc_change_24h": 3.247569022652038,
+    "eth_price": 1678.47,
+    "eth_change_24h": 2.577734368869826,
+    "total_mcap_usd": 2101200950967.541,
+    "total_volume_24h_usd": 80452929568.05627,
+    "btc_dominance": 57.81646872470407,
+    "mcap_change_24h": -0.6392487750120993
+  },
+  "movers": {
+    "gainers": [
+      {
+        "id": "useless-3",
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price": 0.096071,
+        "change_24h": 22.27725,
+        "volume_24h": 18504536,
+        "market_cap": 96031284,
+        "high_24h": 0.097746,
+        "low_24h": 0.078071,
+        "context": "trading near its 24h high"
+      },
+      {
+        "id": "official-trump",
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "price": 0.900065,
+        "change_24h": 19.97081,
+        "volume_24h": 484884467,
+        "market_cap": 264753748,
+        "high_24h": 1.097,
+        "low_24h": 0.732693,
+        "context": "turnover 1.8x its market cap in 24h — extremely heavy trading"
+      },
+      {
+        "id": "omnibridge-bridged-zcash-solana",
+        "symbol": "ZEC",
+        "name": "OmniBridge Bridged Zcash (Solana)",
+        "price": 859.78,
+        "change_24h": 10.98425,
+        "volume_24h": 24440379,
+        "market_cap": 95936981,
+        "high_24h": 864.84,
+        "low_24h": 758.72,
+        "context": "turnover 25% of its market cap in 24h; trading near its 24h high"
+      },
+      {
+        "id": "world-liberty-financial",
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price": 0.01449629,
+        "change_24h": 10.53253,
+        "volume_24h": 237833630,
+        "market_cap": 386161451,
+        "high_24h": 0.01666244,
+        "low_24h": 0.01255732,
+        "context": "turnover 62% of its market cap in 24h — heavy trading"
+      },
+      {
+        "id": "meteora",
+        "symbol": "MET",
+        "name": "Meteora",
+        "price": 0.176265,
+        "change_24h": 10.22014,
+        "volume_24h": 18340153,
+        "market_cap": 100769399,
+        "high_24h": 0.180353,
+        "low_24h": 0.164273,
+        "context": ""
+      }
+    ],
+    "losers": [
+      {
+        "id": "doublezero",
+        "symbol": "2Z",
+        "name": "DoubleZero",
+        "price": 0.01663692,
+        "change_24h": -3.99323,
+        "volume_24h": 5099594,
+        "market_cap": 89618203,
+        "high_24h": 0.0171751,
+        "low_24h": 0.01634587,
+        "context": "trading near its 24h low"
+      },
+      {
+        "id": "swissborg",
+        "symbol": "BORG",
+        "name": "SwissBorg",
+        "price": 0.126478,
+        "change_24h": -1.68025,
+        "volume_24h": 254667,
+        "market_cap": 124112384,
+        "high_24h": 0.134731,
+        "low_24h": 0.126152,
+        "context": "trading near its 24h low"
+      },
+      {
+        "id": "basic-attention-token",
+        "symbol": "BAT",
+        "name": "Basic Attention",
+        "price": 0.073247,
+        "change_24h": -1.08757,
+        "volume_24h": 7902033,
+        "market_cap": 109512160,
+        "high_24h": 0.076737,
+        "low_24h": 0.072694,
+        "context": "trading near its 24h low"
+      },
+      {
+        "id": "zebec-network",
+        "symbol": "ZBCN",
+        "name": "Zebec Network",
+        "price": 0.00159557,
+        "change_24h": -0.35577,
+        "volume_24h": 7377022,
+        "market_cap": 159656847,
+        "high_24h": 0.00163979,
+        "low_24h": 0.00158347,
+        "context": "trading near its 24h low"
+      },
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.02878,
+        "change_24h": -0.18625,
+        "volume_24h": 25612200,
+        "market_cap": 227488075,
+        "high_24h": 0.03007641,
+        "low_24h": 0.02804378,
+        "context": ""
+      }
+    ]
+  },
+  "volume": [
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "price": 72.96,
+      "change_24h": 3.23349,
+      "volume_24h": 2555321079,
+      "market_cap": 43225299321,
+      "high_24h": 73.98,
+      "low_24h": 70.21,
+      "context": "trading near its 24h high"
+    },
+    {
+      "id": "coinbase-wrapped-btc",
+      "symbol": "CBBTC",
+      "name": "Coinbase Wrapped BTC",
+      "price": 60329,
+      "change_24h": 3.18737,
+      "volume_24h": 539654436,
+      "market_cap": 6503364220,
+      "high_24h": 61373,
+      "low_24h": 57837,
+      "context": "trading near its 24h high"
+    },
+    {
+      "id": "official-trump",
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "price": 0.900065,
+      "change_24h": 19.97081,
+      "volume_24h": 484884467,
+      "market_cap": 264753748,
+      "high_24h": 1.097,
+      "low_24h": 0.732693,
+      "context": "turnover 1.8x its market cap in 24h — extremely heavy trading"
+    },
+    {
+      "id": "wrapped-solana",
+      "symbol": "WSOL",
+      "name": "Wrapped SOL",
+      "price": 72.91,
+      "change_24h": 3.23402,
+      "volume_24h": 291722410,
+      "market_cap": 1016925845,
+      "high_24h": 73.97,
+      "low_24h": 70.13,
+      "context": "turnover 29% of its market cap in 24h; trading near its 24h high"
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 9.08,
+      "change_24h": -0.06266,
+      "volume_24h": 284485231,
+      "market_cap": 6962699601,
+      "high_24h": 9.44,
+      "low_24h": 8.98,
+      "context": "trading near its 24h low"
+    }
+  ],
+  "trendingPools": [
+    {
+      "name": "TRUMP / USDC",
+      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "price_usd": 0.8995269552608387,
+      "change_h24": 20.208,
+      "change_h1": -2.057,
+      "volume_h24": 9095057.08428097,
+      "fdv_usd": 901317140.674328,
+      "created_at": "2025-01-18T06:53:58Z",
+      "age": "682.5d ago"
+    },
+    {
+      "name": "CLAUDIA / SOL",
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "price_usd": 0.017237978778337527,
+      "change_h24": 142.757,
+      "change_h1": 141.16,
+      "volume_h24": 4092548.39149885,
+      "fdv_usd": 16123052.9480477,
+      "created_at": "2026-10-07T01:44:30Z",
+      "age": "55.7d ago"
+    },
+    {
+      "name": "STONK / SOL",
+      "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "price_usd": 0.03846612592349507,
+      "change_h24": 24.69,
+      "change_h1": -2.229,
+      "volume_h24": 3413457.25529464,
+      "fdv_usd": 29612957.3993451,
+      "created_at": "2026-08-12T10:51:40Z",
+      "age": "111.3d ago"
+    },
+    {
+      "name": "WINSTON / SOL",
+      "address": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
+      "price_usd": 0.00005993975506031106,
+      "change_h24": 1351.239,
+      "change_h1": -12.395,
+      "volume_h24": 3255681.04353749,
+      "fdv_usd": 58946.8143749042,
+      "created_at": "2026-11-27T13:14:56Z",
+      "age": "4.2d ago"
+    },
+    {
+      "name": "INFINITE / SOL",
+      "address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "price_usd": 0.0004712196626589293,
+      "change_h24": 13.982,
+      "change_h1": 13.642,
+      "volume_h24": 1940553.45123446,
+      "fdv_usd": 458025.600386581,
+      "created_at": "2026-11-30T14:04:26Z",
+      "age": "28h ago"
+    }
+  ],
+  "newPools": [
+    {
+      "name": "THEO / SOL",
+      "address": "5ytR7ReiYaevmSKHE1naK1xDzZR4V3JNoMMaPppbCnXG",
+      "price_usd": 0.000014268152618118272,
+      "change_h24": 210.096,
+      "volume_h24": 4551.2733002097,
+      "fdv_usd": 13561.17469,
+      "created_at": "2026-12-01T18:26:29Z",
+      "age": "1m ago",
+      "risk_flag": "micro-cap — very high risk"
+    },
+    {
+      "name": "GIFTMAS / SOL",
+      "address": "ADCqkGSFF53RQvjBTxRy15uT4bKdv4SXS89infY93W46",
+      "price_usd": 0.000002043637061533453,
+      "change_h24": 0.06,
+      "volume_h24": 0.1443350607,
+      "fdv_usd": 2043.637062,
+      "created_at": "2026-12-01T18:26:27Z",
+      "age": "1m ago",
+      "risk_flag": "micro-cap — very high risk"
+    },
+    {
+      "name": "tony / SOL",
+      "address": "AwLmxkmbfAEpYgRoHpLdjYjxdneNqWbTLvPtKZGKZmon",
+      "price_usd": 5.1616395683603546e-8,
+      "change_h24": -95.244,
+      "volume_h24": 336.146807323,
+      "fdv_usd": 195.85157084,
+      "created_at": "2026-12-01T18:26:26Z",
+      "age": "1m ago",
+      "risk_flag": "micro-cap — very high risk"
+    },
+    {
+      "name": "KINS / SOL",
+      "address": "A1bMRY42onLTivPTgRhDJwXEabx7vfHzqggMsjj4urjC",
+      "price_usd": 0.01830542179199697,
+      "change_h24": 9.669,
+      "volume_h24": 474.403088656,
+      "fdv_usd": 18305421.79,
+      "created_at": "2026-12-01T18:26:25Z",
+      "age": "1m ago",
+      "risk_flag": null
+    },
+    {
+      "name": "TACOPEPE / SOL",
+      "address": "7gFAquFcKDdRkKkH3q5BURrnAzYZZttbUcFMXwbwpcFo",
+      "price_usd": 1.4118665072014943e-7,
+      "change_h24": -86.807,
+      "volume_h24": 305.212685688,
+      "fdv_usd": 539.9462822,
+      "created_at": "2026-12-01T18:26:24Z",
+      "age": "1m ago",
+      "risk_flag": "micro-cap — very high risk"
+    }
+  ],
+  "trendingSearch": [
+    {
+      "id": "asenseai",
+      "symbol": "ASENSE",
+      "name": "AsenseAI",
+      "market_cap_rank": 786,
+      "price_btc": 3.0857391732959993e-7
+    },
+    {
+      "id": "official-trump",
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "market_cap_rank": 132,
+      "price_btc": 0.0000149545543030232
+    },
+    {
+      "id": "world-liberty-financial",
+      "symbol": "WLFI",
+      "name": "World Liberty Financial",
+      "market_cap_rank": 109,
+      "price_btc": 2.3965671009801573e-7
+    },
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "market_cap_rank": 1,
+      "price_btc": 0.9983048123323505
+    },
+    {
+      "id": "evaa-protocol",
+      "symbol": "EVAA",
+      "name": "EVAA Protocol",
+      "market_cap_rank": 238,
+      "price_btc": 0.00025516401955371113
+    },
+    {
+      "id": "pudgy-penguins",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "market_cap_rank": 125,
+      "price_btc": 7.431412153526515e-8
+    },
+    {
+      "id": "extended-2",
+      "symbol": "XTEN",
+      "name": "Extended",
+      "market_cap_rank": 415,
+      "price_btc": 0.0000023822242506024745
+    }
+  ],
+  "why": [
+    {
+      "symbol": "USELESS",
+      "name": "Useless Coin",
+      "change_24h": 22.27725,
+      "text": "USELESS moved +22.28% in 24h; trading near its 24h high.",
+      "source": "Derived from CoinGecko data"
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "change_24h": 19.97081,
+      "text": "TRUMP moved +19.97% in 24h; turnover 1.8x its market cap in 24h — extremely heavy trading.",
+      "source": "Derived from CoinGecko data"
+    },
+    {
+      "symbol": "ZEC",
+      "name": "OmniBridge Bridged Zcash (Solana)",
+      "change_24h": 10.98425,
+      "text": "ZEC moved +10.98% in 24h; turnover 25% of its market cap in 24h; trading near its 24h high.",
+      "source": "Derived from CoinGecko data"
+    },
+    {
+      "symbol": "2Z",
+      "name": "DoubleZero",
+      "change_24h": -3.99323,
+      "text": "2Z moved -3.99% in 24h; trading near its 24h low.",
+      "source": "Derived from CoinGecko data"
+    },
+    {
+      "symbol": "BORG",
+      "name": "SwissBorg",
+      "change_24h": -1.68025,
+      "text": "BORG moved -1.68% in 24h; trading near its 24h low.",
+      "source": "Derived from CoinGecko data"
+    }
+  ]
+}
